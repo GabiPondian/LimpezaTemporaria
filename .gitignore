@@ -1,6 +1,7 @@
 # Compilação
 build/
-dist/
 *.spec
 __pycache__/
 *.pyc
+
+# O executável pronto é publicado junto (dist/LimpezaSeguraTemporarios.exe).

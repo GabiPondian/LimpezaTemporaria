@@ -34,9 +34,36 @@ O programa também **não** altera permissões, não muda variáveis de ambiente
 usa curingas, não força a exclusão de arquivos em uso, não acessa a internet e
 não roda nada em segundo plano.
 
+## Baixar e rodar (a partir do GitHub)
+
+**Opção A — usar o programa pronto (não precisa de Python).**
+
+1. Baixe o projeto: botão verde **Code** → **Download ZIP**.
+2. **Extraia** o ZIP (não execute nada de dentro do ZIP).
+3. Abra a pasta `LimpezaTemporaria-main\dist` e dê duplo clique em
+   `LimpezaSeguraTemporarios.exe`.
+
+Na primeira execução o Windows pode avisar que "protegeu o computador" porque o
+arquivo não tem assinatura digital: clique em **Mais informações** →
+**Executar assim mesmo**.
+
+**Opção B — rodar pelo código, sem gerar .exe.** Precisa de Python 3.10+.
+
+1. Baixe e extraia o ZIP como acima.
+2. Na barra de endereço da pasta, digite `cmd` e pressione Enter.
+3. Execute: `python main.py`
+
+Não tem Python? Instale em <https://python.org> (marque **Add Python to PATH**).
+
+**Opção C — recompilar o .exe** (após alterar o código): duplo clique em
+`build.bat`. O arquivo será recriado em `dist\`.
+
+> O `.exe` é gerado com PyInstaller `--onefile --windowed`: um único arquivo,
+sem console, para Windows 10/11 de 64 bits.
+
 ## Como usar
 
-1. Abra `dist\LimpezaSeguraTemporarios.exe`.
+1. Abra `dist\LimpezaSeguraTemporarios.exe` (ou rode `python main.py`).
 2. Clique em **Analisar arquivos** (somente leitura).
 3. Confira os cartões, a lista e, se quiser, **Revisar exclusões**.
 4. Clique em **Iniciar limpeza** e confirme.
